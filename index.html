@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVR DABBA | School Lunch Box Delivery Hyderabad | Pure Home Food to School</title>
+  <meta name="description" content="AVR Dabba is Hyderabad's premier home-to-school lunch box pickup & delivery service. You cook with love at home, we deliver fresh & hot to your child's classroom desk.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+</head>
+<body>
+
+  <!-- ================= SITE HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      
+      <!-- Brand Area: Dark Squircle Badge + AVR DABBA + Subtitle -->
+      <a href="index.html" class="brand-logo" title="AVR Dabba">
+        <div class="brand-badge-box">
+          <img src="assets/images/logo.jpg" alt="AVR Dabba Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text-stack">
+          <span class="brand-main-title">AVR DABBA</span>
+          <span class="brand-sub-tagline">YOU COOK WITH LOVE, WE DELIVER WITH CARE</span>
+        </div>
+      </a>
+
+      <!-- Center Nav Links -->
+      <ul class="nav-links">
+        <li class="nav-item active"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item"><a href="menu.html">Services</a></li>
+        <li class="nav-item"><a href="how-it-works.html">How it works</a></li>
+        <li class="nav-item"><a href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a href="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a href="contact.html">FAQ</a></li>
+      </ul>
+
+      <!-- Right Action Items -->
+      <div class="nav-actions">
+        <a href="tel:9281271759" class="nav-phone-link" title="Call AVR Dabba">
+          <i class="bi bi-telephone"></i>
+          <span>+91 92812 71759</span>
+        </a>
+        <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn-nav-outline" title="WhatsApp Connect">
+          <i class="bi bi-box-arrow-in-right"></i>
+          <span>Sign In</span>
+        </a>
+        <a href="javascript:void(0)" onclick="openWhatsApp('Hi AVR Dabba, I want to get started with daily school lunch box pickup!')" class="btn-nav-primary">
+          Get Started
+        </a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION WITH 3D DABBA ================= -->
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        
+        <!-- Crucial Clarification Banner -->
+        <div class="notice-delivery-only scroll-reveal-item">
+          <div class="notice-icon-box">
+            <i class="bi bi-house-heart-fill"></i>
+          </div>
+          <div class="notice-text">
+            <h4>Pure Home-Cooked Food Delivery Service</h4>
+            <p>AVR DABBA does not prepare commercial food. You cook fresh, healthy meals with mother's love at home; we safely pick it up from your doorstep and deliver it piping hot directly to your child's school desk.</p>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          
+          <!-- Left Hero Content -->
+          <div class="hero-content scroll-reveal-item">
+            <div class="hero-slogan-badge">
+              <i class="bi bi-stars" style="color: var(--color-gold);"></i>
+              <span>You Cook With Love – We Deliver With Care</span>
+            </div>
+
+            <h1 class="hero-title">
+              From <span class="highlight-red">Parent's Kitchen</span> to <span class="highlight-gold">Child's School Desk</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Hyderabad's trusted home-to-school lunch box pickup service. Say goodbye to the 5:00 AM cooking rush! Cook comfortably at 9:30 AM—our verified delivery executive picks up the lunch box from your doorstep and delivers it hot to your child before the lunch bell rings.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-cta-group">
+              <a href="javascript:void(0)" onclick="openWhatsApp('Hi AVR Dabba, I want to book daily school lunch box pickup for my child!')" class="btn btn-primary">
+                <i class="bi bi-whatsapp"></i>
+                <span>Book Pickup on WhatsApp (92812 71759)</span>
+              </a>
+              <a href="how-it-works.html" class="btn btn-secondary">
+                <i class="bi bi-arrow-right-circle"></i>
+                <span>Explore Delivery Process</span>
+              </a>
+            </div>
+
+            <!-- Quick Live Stats -->
+            <div class="hero-stats-row">
+              <div class="hero-stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label"><i class="bi bi-fire" style="color: var(--color-primary);"></i> Hot & Fresh Delivery</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="stat-number">45+</span>
+                <span class="stat-label"><i class="bi bi-building" style="color: var(--color-gold);"></i> Schools in Hyderabad</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="stat-number" id="hero-stat-rating">4.9 ★</span>
+                <span class="stat-label"><i class="bi bi-patch-check-fill" style="color: var(--color-navy);"></i> Verified Parent Trust</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive 3D WebGL Dabba Viewer -->
+          <div class="hero-3d-stage scroll-reveal-item">
+            <div class="badge-3d-floating">
+              <i class="bi bi-box-seam" style="color: var(--color-gold);"></i>
+              <span>3D Deep Red Indian Carriage Tiffin</span>
+            </div>
+            <div class="floating-hint">
+              <i class="bi bi-hand-index-thumb"></i>
+              <span>Drag to rotate 360°</span>
+            </div>
+
+            <div id="dabba-3d-canvas-container" class="canvas-wrap">
+              <!-- Three.js Canvas injected here -->
+            </div>
+
+            <!-- 3D Controls -->
+            <div class="hero-3d-controls">
+              <button id="btn-explode-3d" class="ctrl-btn">
+                <i class="bi bi-layers"></i> Open & Inspect Meals (3D)
+              </button>
+              <button id="btn-rotate-3d" class="ctrl-btn active">
+                <i class="bi bi-arrow-repeat"></i> Auto Rotate
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOTSTRAP CAROUSEL: AI IMAGE SLIDESHOW OF AVR DABBA JOURNEY ================= -->
+    <section class="carousel-showcase-section">
+      <div class="container">
+        
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-images"></i> Visual Journey of AVR Dabba
+          </span>
+          <h2>The AVR Dabba Delivery Experience</h2>
+          <p>Follow how mother's morning home cooking travels safely to the child's desk every school day.</p>
+        </div>
+
+        <div class="carousel-wrap-box scroll-reveal-item" id="avrDabbaCarousel">
+          <div class="carousel-inner">
+            
+            <!-- Slide 1: Doorstep Pickup -->
+            <div class="carousel-item active">
+              <img src="assets/images/slide-pickup-doorstep.jpg" alt="AVR Dabba Executive Picking Up Lunch Box from Mother at Doorstep in Hyderabad">
+              <div class="carousel-caption-custom">
+                <h3><span class="slide-step-badge">Stage 1</span> Doorstep Morning Pickup (09:30 AM - 10:15 AM)</h3>
+                <p>Parents prepare healthy meals at a relaxed morning hour. Our verified executive in white AVR DABBA uniform arrives right at your doorstep to safely collect the warm tiffin box.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Walking & Transit -->
+            <div class="carousel-item">
+              <img src="assets/images/delivery-boy-walking-scene.jpg" alt="Full-body 3D Delivery Executive Walking with Red Lunch Box to School Campus">
+              <div class="carousel-caption-custom">
+                <h3><span class="slide-step-badge">Stage 2</span> Insulated 5-Hour Heat-Lock Transit</h3>
+                <p>Secured in specialized thermal carriers, meals maintain 65°C+ warmth without any spilling or damage during cluster transit across Hyderabad schools.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: School Gate Handover -->
+            <div class="carousel-item">
+              <img src="assets/images/slide-school-handover.jpg" alt="Delivery Executive Handing Over Dabba at School Lunch Drop-off Counter with School Coordinator">
+              <div class="carousel-caption-custom">
+                <h3><span class="slide-step-badge">Stage 3</span> School Security & Desk Handover (11:30 AM - 11:55 AM)</h3>
+                <p>Our staff enters designated school drop-off counters with verified security badges, carefully tagging each box with the student's name, grade, and section.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Happy Child Eating -->
+            <div class="carousel-item">
+              <img src="assets/images/slide-child-eating-happy.jpg" alt="Happy School Child Joyfully Eating Steaming Hot Home Food from 3-Tier Red AVR Dabba at Classroom Desk">
+              <div class="carousel-caption-custom">
+                <h3><span class="slide-step-badge">Stage 4</span> Child Joyfully Eats Hot Home Food (12:15 PM)</h3>
+                <p>When the lunch bell rings, your child opens a steaming hot, mother-cooked meal full of love and energy, keeping them healthy and attentive throughout the day!</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <button class="carousel-control-prev" aria-label="Previous Slide">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button class="carousel-control-next" aria-label="Next Slide">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+
+          <!-- Carousel Indicators -->
+          <div class="carousel-indicators-custom">
+            <button class="carousel-indicator-btn active" aria-label="Slide 1"></button>
+            <button class="carousel-indicator-btn" aria-label="Slide 2"></button>
+            <button class="carousel-indicator-btn" aria-label="Slide 3"></button>
+            <button class="carousel-indicator-btn" aria-label="Slide 4"></button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS 4-STEP PIPELINE (WITH AI IMAGES) ================= -->
+    <section class="how-it-works-preview">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-clock-history"></i> The 4-Stage Daily Process
+          </span>
+          <h2>How AVR Dabba Works</h2>
+          <p>Delivering mother's love and home-cooked nutrition with extreme punctuality every single school day.</p>
+        </div>
+
+        <div class="steps-grid">
+          
+          <!-- Step 1 -->
+          <div class="step-card card-3d scroll-reveal-item">
+            <div class="step-badge-num">1</div>
+            <div class="step-card-img-wrap">
+              <img src="assets/images/slide-pickup-doorstep.jpg" alt="Parent Preparing Food & Handover">
+            </div>
+            <h3>1. Parent Prepares Food</h3>
+            <p>You cook fresh, healthy food at home at your own relaxed morning time (09:00 AM - 10:00 AM). No 5:00 AM dawn rush.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card card-3d scroll-reveal-item">
+            <div class="step-badge-num">2</div>
+            <div class="step-card-img-wrap">
+              <img src="assets/images/delivery-boy-walking-scene.jpg" alt="Doorstep Pickup and Transit">
+            </div>
+            <h3>2. Doorstep Pickup</h3>
+            <p>Our verified partner arrives at your residence at the scheduled morning slot with specialized thermal insulated carriers.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card card-3d scroll-reveal-item">
+            <div class="step-badge-num">3</div>
+            <div class="step-card-img-wrap">
+              <img src="assets/images/slide-school-handover.jpg" alt="School Gate Handover">
+            </div>
+            <h3>3. School Gate Handover</h3>
+            <p>We safely transport the dabba and coordinate with school security to deliver directly before the lunch bell rings.</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="step-card card-3d scroll-reveal-item">
+            <div class="step-badge-num">4</div>
+            <div class="step-card-img-wrap">
+              <img src="assets/images/slide-child-eating-happy.jpg" alt="Child Eating Warm Home Food">
+            </div>
+            <h3>4. Child Enjoys Warm Food</h3>
+            <p>Your child opens a steaming hot, mother-made meal with full energy. The clean lunch box is safely returned back!</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY PARENTS CHOOSE AVR DABBA ================= -->
+    <section class="why-section">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-navy">
+            <i class="bi bi-heart-pulse-fill"></i> Peace of Mind for Families
+          </span>
+          <h2>Why Parents Choose AVR Dabba</h2>
+          <p>Because nothing in the world matches the love, health, and cleanliness of mother's home cooking.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card card-3d scroll-reveal-item">
+            <div class="why-card-icon">
+              <i class="bi bi-alarm-fill"></i>
+            </div>
+            <h3>No 5:00 AM Morning Panic</h3>
+            <p>Wake up peacefully. Prepare your child's meal at 9:30 AM with fresh hot rotis and steaming rice right off the flame.</p>
+          </div>
+
+          <div class="why-card card-3d gold scroll-reveal-item">
+            <div class="why-card-icon">
+              <i class="bi bi-truck-front-fill"></i>
+            </div>
+            <h3>Guaranteed On-Time Delivery</h3>
+            <p>Cluster routes across Hyderabad ensure every lunch box reaches the school desk between 11:45 AM and 12:15 PM.</p>
+          </div>
+
+          <div class="why-card card-3d green scroll-reveal-item">
+            <div class="why-card-icon">
+              <i class="bi bi-thermometer-sun"></i>
+            </div>
+            <h3>Multi-Layer Heat Lock</h3>
+            <p>Heavy-duty insulated bags keep meals at optimal eating temperature (65°C+) without needing school microwaves.</p>
+          </div>
+
+          <div class="why-card card-3d red scroll-reveal-item">
+            <div class="why-card-icon">
+              <i class="bi bi-shield-fill-check"></i>
+            </div>
+            <h3>100% Safe & Background-Checked</h3>
+            <p>Verified delivery personnel with school-authorized identity cards ensure complete campus security compliance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIVE CUSTOMER RATINGS & FEEDBACK ================= -->
+    <section class="home-ratings-section">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-star-fill"></i> Verified Parent Community
+          </span>
+          <h2>Parent Reviews & Live Ratings</h2>
+          <p>Read authentic feedback from mothers and fathers across Hyderabad's top schools, or submit your rating live below!</p>
+        </div>
+
+        <div class="rating-widget-layout">
+          
+          <!-- Left: Live Aggregate Ratings Score & Bar Chart -->
+          <div class="rating-overview-card card-3d scroll-reveal-item">
+            <div style="text-align: center;">
+              <span class="score-big" id="home-avg-score">4.9</span>
+              <div id="home-avg-stars" style="margin-top: 6px;"></div>
+              <p style="font-size: 1rem; font-weight: 700; color: var(--color-gold-dark); margin-top: 6px;" id="home-total-count">
+                Based on verified parent reviews
+              </p>
+            </div>
+
+            <!-- Star Progress Bars -->
+            <div class="bars-list">
+              <div class="bar-row">
+                <span>5 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                <div class="bar-track"><div class="bar-fill" id="home-bar-5" style="width: 88%;"></div></div>
+                <span id="home-bar-pct-5">88%</span>
+              </div>
+              <div class="bar-row">
+                <span>4 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                <div class="bar-track"><div class="bar-fill" id="home-bar-4" style="width: 10%;"></div></div>
+                <span id="home-bar-pct-4">10%</span>
+              </div>
+              <div class="bar-row">
+                <span>3 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                <div class="bar-track"><div class="bar-fill" id="home-bar-3" style="width: 2%;"></div></div>
+                <span id="home-bar-pct-3">2%</span>
+              </div>
+              <div class="bar-row">
+                <span>2 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                <div class="bar-track"><div class="bar-fill" id="home-bar-2" style="width: 0%;"></div></div>
+                <span id="home-bar-pct-2">0%</span>
+              </div>
+              <div class="bar-row">
+                <span>1 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                <div class="bar-track"><div class="bar-fill" id="home-bar-1" style="width: 0%;"></div></div>
+                <span id="home-bar-pct-1">0%</span>
+              </div>
+            </div>
+
+            <!-- Call/WhatsApp Quick Help -->
+            <div style="background: var(--color-gold-soft); padding: 1.4rem; border-radius: var(--radius-md); text-align: center; border: 1px solid rgba(200, 129, 45, 0.25);">
+              <h4 style="font-size: 1.1rem; color: var(--color-navy); margin-bottom: 4px;">Have questions about your child's school route?</h4>
+              <p style="font-size: 0.95rem; margin-bottom: 8px;">Call or WhatsApp our Hyderabad operations directly:</p>
+              <a href="tel:9281271759" style="font-weight: 800; color: var(--color-gold-dark); font-size: 1.15rem;">
+                <i class="bi bi-telephone-fill"></i> 92812 71759
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Live Rating Submission Form -->
+          <div class="quick-rate-form-card card-3d scroll-reveal-item">
+            <div class="form-title-row">
+              <span class="badge-tag badge-gold">
+                <i class="bi bi-pencil-square"></i> Rate Your Experience
+              </span>
+              <h3 style="margin-top: 8px; color: var(--color-navy);">Submit Your Verified Rating</h3>
+              <p style="font-size: 0.96rem;">Your feedback is immediately added to the live parent community feed.</p>
+            </div>
+
+            <form id="home-quick-rating-form">
+              <input type="hidden" name="rating" value="5">
+
+              <div class="form-group-wrap">
+                
+                <!-- Star Picker -->
+                <div class="form-field">
+                  <label>Select Rating: <span style="color: var(--color-primary);">*</span></label>
+                  <div class="star-picker-row">
+                    <button type="button" class="star-picker-btn selected" data-star="1"><i class="bi bi-star-fill"></i></button>
+                    <button type="button" class="star-picker-btn selected" data-star="2"><i class="bi bi-star-fill"></i></button>
+                    <button type="button" class="star-picker-btn selected" data-star="3"><i class="bi bi-star-fill"></i></button>
+                    <button type="button" class="star-picker-btn selected" data-star="4"><i class="bi bi-star-fill"></i></button>
+                    <button type="button" class="star-picker-btn selected" data-star="5"><i class="bi bi-star-fill"></i></button>
+                    <span id="rating-status-text" style="font-size: 0.92rem; font-weight: 700; color: var(--color-gold-dark); margin-left: 8px;">
+                      Outstanding & Lifesaver! (5/5)
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Name & School -->
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                  <div class="form-field">
+                    <label for="reviewer-name">Parent Name <span style="color: var(--color-primary);">*</span></label>
+                    <input type="text" id="reviewer-name" placeholder="e.g. Sravanthi Reddy" required>
+                  </div>
+                  <div class="form-field">
+                    <label for="reviewer-school">Child's School <span style="color: var(--color-primary);">*</span></label>
+                    <input type="text" id="reviewer-school" placeholder="e.g. Oakridge / DPS / CHIREC" required>
+                  </div>
+                </div>
+
+                <!-- Comments -->
+                <div class="form-field">
+                  <label for="reviewer-text">Your Experience <span style="color: var(--color-primary);">*</span></label>
+                  <textarea id="reviewer-text" rows="3" placeholder="Tell other parents how AVR Dabba made your mornings stress-free and food warm..." required></textarea>
+                </div>
+
+                <!-- Highlight Tags -->
+                <div class="form-field">
+                  <label>Service Highlights:</label>
+                  <div class="tags-checkbox-grid">
+                    <label class="tag-checkbox-label">
+                      <input type="checkbox" name="review-tags" value="Hot Delivery" checked> <i class="bi bi-fire"></i> Hot Delivery
+                    </label>
+                    <label class="tag-checkbox-label">
+                      <input type="checkbox" name="review-tags" value="Zero 5AM Stress" checked> <i class="bi bi-alarm"></i> Zero 5 AM Stress
+                    </label>
+                    <label class="tag-checkbox-label">
+                      <input type="checkbox" name="review-tags" value="Punctual Pickup" checked> <i class="bi bi-truck"></i> Punctual Pickup
+                    </label>
+                    <label class="tag-checkbox-label">
+                      <input type="checkbox" name="review-tags" value="Safe & Verified Staff"> <i class="bi bi-shield-check"></i> Verified Partner
+                    </label>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <i class="bi bi-send-fill"></i>
+                  <span>Submit Rating & Publish Live</span>
+                </button>
+
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+        <!-- Featured Recent Reviews -->
+        <div style="margin-top: 4rem;">
+          <h3 style="text-align: center; margin-bottom: 2rem; font-size: 1.7rem; color: var(--color-navy);">Recent Verified Parent Feedback</h3>
+          <div id="home-reviews-container" class="why-grid">
+            <!-- Dynamic review cards populated by home.js -->
+          </div>
+          <div style="text-align: center; margin-top: 2.5rem;">
+            <a href="reviews.html" class="btn btn-secondary">
+              <i class="bi bi-chat-quote-fill"></i>
+              <span>View All Parent Reviews & Full Ratings Platform →</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-content scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-heart-fill"></i> Let's Make Mealtime Meaningful & Easy
+          </span>
+          <h2>Give Your Child Warm Homemade Food Every Single Day</h2>
+          <p>Book your daily lunch box pickup slot today. Simple onboarding on WhatsApp in less than 2 minutes!</p>
+          <div class="cta-banner-buttons">
+            <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn-whatsapp">
+              <i class="bi bi-whatsapp"></i>
+              <span>Book Slot on WhatsApp (92812 71759)</span>
+            </a>
+            <a href="contact.html" class="btn btn-secondary">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Check School Delivery Coverage</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-badge-box">
+              <img src="assets/images/logo.jpg" alt="AVR Dabba Mascot" class="brand-logo-img">
+            </div>
+            <div class="brand-text-stack">
+              <span class="brand-main-title" style="color: #FFFFFF;">AVR <span class="gold-txt">DABBA</span></span>
+              <span class="brand-sub-tagline" style="color: #FCD34D;">You Cook With Love • We Deliver With Care</span>
+            </div>
+          </a>
+          <p>
+            Hyderabad's specialized home-to-school lunch box pickup and delivery service. Ensuring children enjoy healthy, warm, mother-cooked meals at their school desks on time every day.
+          </p>
+          <div class="footer-slogan-highlight">
+            "You Cook With Love – We Deliver With Care"
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Services</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Service Features -->
+        <div>
+          <h4 class="footer-heading">Our Promise</h4>
+          <ul class="footer-links">
+            <li><a href="how-it-works.html">No 5:00 AM Morning Rush</a></li>
+            <li><a href="how-it-works.html">Thermal Insulated Bags</a></li>
+            <li><a href="how-it-works.html">Verified Delivery Fleet</a></li>
+            <li><a href="how-it-works.html">Classroom Desk Handover</a></li>
+            <li><a href="how-it-works.html">Zero Food Preparation (Home Food Only)</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>Call / WhatsApp: <a href="tel:9281271759">92812 71759</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>Email: <a href="mailto:avrdabba@gmail.com">avrdabba@gmail.com</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram: <a href="https://instagram.com/avrdabba_hyd" target="_blank">@avrdabba_hyd</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Hyderabad, Telangana, India</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 AVR DABBA. All Rights Reserved. "You Cook With Love – We Deliver With Care."
+        </div>
+        <div class="footer-socials">
+          <a href="javascript:void(0)" onclick="openWhatsApp()" class="social-btn" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://instagram.com/avrdabba_hyd" target="_blank" class="social-btn" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="tel:9281271759" class="social-btn" title="Call Us"><i class="bi bi-telephone-fill"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Buttons -->
+  <div class="floating-quick-bar">
+    <a href="javascript:void(0)" onclick="openWhatsApp()" class="float-action-btn whatsapp" title="Chat on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    <a href="tel:9281271759" class="float-action-btn call" title="Call AVR Dabba">
+      <i class="bi bi-telephone-fill"></i>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/3d-game-bg.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/ratings.js"></script>
+  <script src="js/3d-dabba.js"></script>
+  <script src="js/3d-card-tilt.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

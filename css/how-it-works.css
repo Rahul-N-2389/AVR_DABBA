@@ -1,0 +1,275 @@
+/* ==========================================================================
+   HOW IT WORKS PAGE STYLES - AVR DABBA (WITH STEP IMAGES)
+   ========================================================================== */
+
+.page-hero-banner {
+  padding: 3.5rem 0 3rem 0;
+  text-align: center;
+  position: relative;
+}
+
+/* Simulator Section */
+.simulator-section {
+  padding: 3rem 0 4.5rem 0;
+}
+
+.simulator-box {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card-hover);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sim-checkpoints {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sim-checkpoint-btn {
+  background: #F8FAFC;
+  border: 1.5px solid #CBD5E1;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.sim-checkpoint-btn:hover {
+  border-color: var(--color-gold);
+  background: var(--color-gold-soft);
+}
+
+.sim-checkpoint-btn.active {
+  background: var(--color-primary);
+  color: #FFFFFF;
+  border-color: var(--color-primary-dark);
+  box-shadow: 0 4px 12px rgba(196, 30, 36, 0.3);
+}
+
+.sim-track-container {
+  position: relative;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.sim-road-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.sim-road-progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-gold) 0%, var(--color-primary) 100%);
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}
+
+.sim-van-marker {
+  position: absolute;
+  left: 0%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 44px;
+  background: #FFFFFF;
+  border: 2px solid var(--color-gold);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: left 0.4s ease;
+}
+
+.sim-status-display {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  padding: 1.8rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Timeline Flow with AI Images */
+.timeline-section {
+  padding: 5rem 0;
+  background: var(--bg-cream);
+  border-top: 1px solid var(--color-border);
+}
+
+.timeline-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.timeline-flow::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 36px;
+  width: 4px;
+  background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-gold) 50%, var(--color-green) 100%);
+  border-radius: var(--radius-full);
+}
+
+.timeline-node {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  position: relative;
+}
+
+.timeline-time-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 72px;
+  flex-shrink: 0;
+  z-index: 5;
+}
+
+.time-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--color-navy);
+  color: #FFFFFF;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.25);
+}
+
+.timeline-time-badge span {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--color-navy);
+}
+
+.timeline-card-wrap {
+  flex: 1;
+}
+
+.timeline-card {
+  background: #FFFFFF;
+  padding: 2.2rem;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2rem;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-gold);
+}
+
+.timeline-card-img {
+  width: 100%;
+  height: 200px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.timeline-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.timeline-card:hover .timeline-card-img img {
+  transform: scale(1.06);
+}
+
+.timeline-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.timeline-card-content h3 {
+  font-size: 1.35rem;
+  color: var(--color-navy);
+}
+
+.timeline-card-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
+/* Tech Section */
+.tech-section {
+  padding: 5rem 0;
+  background: #FFFFFF;
+  border-top: 1px solid var(--color-border);
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tech-card {
+  background: #FFFDF9;
+  padding: 2.2rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tech-icon {
+  font-size: 2.2rem;
+}
+
+@media (max-width: 960px) {
+  .sim-status-display {
+    grid-template-columns: 1fr;
+  }
+  .timeline-card {
+    grid-template-columns: 1fr;
+  }
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}

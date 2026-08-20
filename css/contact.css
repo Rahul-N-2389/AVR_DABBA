@@ -1,0 +1,147 @@
+/* ==========================================================================
+   CONTACT & SCHOOL COVERAGE PAGE STYLES - AVR DABBA
+   ========================================================================== */
+
+.page-hero-banner {
+  padding: 4.5rem 0 3.5rem 0;
+  background: linear-gradient(135deg, #FCF9F2 0%, #F5EEDB 100%);
+  text-align: center;
+  border-bottom: 1px solid #EBE4D5;
+}
+
+.coverage-checker-section {
+  padding: 4rem 0;
+  background: #FFFFFF;
+  border-bottom: 1px solid #EBE4D5;
+}
+
+.checker-card {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #FFFDF9;
+  border: 2px solid rgba(217, 119, 6, 0.3);
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.checker-input-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.checker-input-row input {
+  flex: 1;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 12px 18px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid #CBD5E1;
+  outline: none;
+  background: #FFFFFF;
+}
+
+.checker-input-row input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(201, 42, 42, 0.12);
+}
+
+.checker-result-box {
+  margin-top: 1.5rem;
+  padding: 1.2rem;
+  border-radius: var(--radius-md);
+  display: none;
+  text-align: left;
+  animation: fadeIn 0.3s ease;
+}
+
+.checker-result-box.success {
+  display: block;
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
+  color: #166534;
+}
+
+.checker-result-box.info {
+  display: block;
+  background: #FEF3C7;
+  border: 1.5px solid #FCD34D;
+  color: #92400E;
+}
+
+/* Contact Grid */
+.contact-section {
+  padding: 5.5rem 0;
+  background: var(--bg-cream);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 3.5rem;
+}
+
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-card-item {
+  background: #FFFFFF;
+  padding: 1.8rem;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid #E2E8F0;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-bounce);
+}
+
+.contact-card-item:hover {
+  border-color: var(--color-gold-light);
+  transform: translateY(-3px);
+}
+
+.contact-icon-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.contact-icon-wrap.green {
+  background: #DCFCE7;
+  color: #16A34A;
+}
+
+.contact-icon-wrap.gold {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.contact-form-box {
+  background: #FFFFFF;
+  padding: 2.8rem;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid #E2E8F0;
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .checker-input-row {
+    flex-direction: column;
+  }
+}

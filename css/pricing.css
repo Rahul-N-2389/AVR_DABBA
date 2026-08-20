@@ -1,0 +1,215 @@
+/* ==========================================================================
+   PRICING & PLANS PAGE STYLES - AVR DABBA
+   ========================================================================== */
+
+.page-hero-banner {
+  padding: 4.5rem 0 3.5rem 0;
+  background: linear-gradient(135deg, #FCF9F2 0%, #FAF4E6 100%);
+  text-align: center;
+  border-bottom: 1px solid #EBE4D5;
+}
+
+.plans-section {
+  padding: 5.5rem 0;
+  background: #FFFFFF;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.plan-card {
+  background: #FFFDF9;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid #E2E8F0;
+  padding: 2.8rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform var(--transition-bounce), box-shadow var(--transition-fast);
+}
+
+.plan-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.plan-card.popular {
+  background: #FFFFFF;
+  border: 2.5px solid var(--color-primary);
+  box-shadow: var(--shadow-3d);
+}
+
+.popular-ribbon {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  color: #FFFFFF;
+  padding: 6px 20px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(201, 42, 42, 0.3);
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  color: var(--color-dark);
+  margin-bottom: 0.4rem;
+}
+
+.plan-price-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 1.5rem 0;
+}
+
+.plan-currency {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.plan-price {
+  font-family: var(--font-heading);
+  font-size: 3.2rem;
+  font-weight: 900;
+  color: var(--color-dark);
+  line-height: 1;
+}
+
+.plan-period {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.plan-features-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 2.5rem;
+  flex: 1;
+}
+
+.plan-features-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+.plan-features-list li svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-green);
+  flex-shrink: 0;
+}
+
+/* Calculator Section */
+.calc-section {
+  padding: 5.5rem 0;
+  background: var(--bg-cream);
+  border-top: 1px solid #EBE4D5;
+  border-bottom: 1px solid #EBE4D5;
+}
+
+.calc-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: 3rem;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-md);
+  border: 1.5px solid #E2E8F0;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.calc-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.calc-result-box {
+  background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+  color: #FFFFFF;
+  padding: 2.2rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.calc-total-num {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 900;
+  color: #FCD34D;
+}
+
+/* Comparison Table */
+.compare-section {
+  padding: 5.5rem 0;
+  background: #FFFFFF;
+}
+
+.compare-table-wrap {
+  overflow-x: auto;
+  margin-top: 2rem;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #E2E8F0;
+  font-size: 0.95rem;
+}
+
+.compare-table th {
+  background: #F8FAFC;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  color: var(--color-dark);
+}
+
+.compare-table th.highlight,
+.compare-table td.highlight {
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 960px) {
+  .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .calc-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | AVR DABBA - Home to School Lunch Box Delivery</title>
+  <meta name="description" content="Discover how AVR Dabba delivers fresh, hot homemade lunch from your kitchen to your child's school desk in Hyderabad. Safe, punctual, and stress-free.">
+  
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/how-it-works.css">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+</head>
+<body>
+
+  <!-- ================= SITE HEADER / NAVBAR ================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      
+      <!-- Brand Area: Dark Squircle Badge + AVR DABBA + Subtitle -->
+      <a href="index.html" class="brand-logo" title="AVR Dabba">
+        <div class="brand-badge-box">
+          <img src="assets/images/logo.jpg" alt="AVR Dabba Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-text-stack">
+          <span class="brand-main-title">AVR DABBA</span>
+          <span class="brand-sub-tagline">YOU COOK WITH LOVE, WE DELIVER WITH CARE</span>
+        </div>
+      </a>
+
+      <!-- Center Nav Links -->
+      <ul class="nav-links">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item"><a href="menu.html">Services</a></li>
+        <li class="nav-item active"><a href="how-it-works.html">How it works</a></li>
+        <li class="nav-item"><a href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a href="reviews.html">Reviews</a></li>
+        <li class="nav-item"><a href="contact.html">FAQ</a></li>
+      </ul>
+
+      <!-- Right Action Items -->
+      <div class="nav-actions">
+        <a href="tel:9281271759" class="nav-phone-link" title="Call AVR Dabba">
+          <i class="bi bi-telephone"></i>
+          <span>+91 92812 71759</span>
+        </a>
+        <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn-nav-outline" title="WhatsApp Connect">
+          <i class="bi bi-box-arrow-in-right"></i>
+          <span>Sign In</span>
+        </a>
+        <a href="javascript:void(0)" onclick="openWhatsApp('Hi AVR Dabba, I want to get started with daily school lunch box pickup!')" class="btn-nav-primary">
+          Get Started
+        </a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-hero-banner">
+      <div class="container">
+        
+        <div class="notice-delivery-only scroll-reveal-item" style="max-width: 860px; margin: 0 auto 2rem auto;">
+          <div class="notice-icon-box">
+            <i class="bi bi-info-circle-fill"></i>
+          </div>
+          <div class="notice-text" style="text-align: left;">
+            <h4>Home-Prepared Meal Pickup & Delivery Only</h4>
+            <p>AVR DABBA does not cook food in commercial kitchens. We solely transport the nutritious, loving food prepared by you at home directly to your child's school desk.</p>
+          </div>
+        </div>
+
+        <span class="badge-tag badge-gold scroll-reveal-item">
+          <i class="bi bi-clock-history"></i> The Seamless Delivery Process
+        </span>
+        <h1 class="scroll-reveal-item" style="margin-top: 8px;">From Mother's Kitchen to Classroom Desk</h1>
+        <p class="scroll-reveal-item" style="max-width: 760px; margin: 0.8rem auto 0 auto; font-size: 1.15rem;">
+          A step-by-step walkthrough of how AVR Dabba eliminates morning rush, keeps food steaming hot, and coordinates directly with school gates across Hyderabad.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= INTERACTIVE SIMULATOR ================= -->
+    <section class="simulator-section">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-green">
+            <i class="bi bi-play-circle-fill"></i> Live Route Simulation
+          </span>
+          <h2>Interactive Delivery Journey</h2>
+          <p>Click on any milestone below to see the temperature retention and status as the dabba travels across Hyderabad.</p>
+        </div>
+
+        <div class="simulator-box scroll-reveal-item">
+          <div class="sim-checkpoints">
+            <button class="sim-checkpoint-btn active" data-step="1"><i class="bi bi-house-door-fill"></i> 1. Kitchen Packing</button>
+            <button class="sim-checkpoint-btn" data-step="2"><i class="bi bi-bag-check-fill"></i> 2. Doorstep Pickup</button>
+            <button class="sim-checkpoint-btn" data-step="3"><i class="bi bi-scooter"></i> 3. Insulated Transit</button>
+            <button class="sim-checkpoint-btn" data-step="4"><i class="bi bi-shield-check"></i> 4. School Security</button>
+            <button class="sim-checkpoint-btn" data-step="5"><i class="bi bi-bell-fill"></i> 5. Child's Desk</button>
+          </div>
+
+          <div class="sim-track-container">
+            <div class="sim-road-line">
+              <div class="sim-road-progress" id="sim-progress"></div>
+            </div>
+            <div class="sim-van-marker" id="sim-van"><i class="bi bi-scooter" style="color: var(--color-gold-dark);"></i></div>
+          </div>
+
+          <div style="text-align: right; margin-bottom: 0.5rem;">
+            <button id="btn-sim-play" class="btn btn-secondary" style="font-size: 0.92rem; padding: 8px 18px;">
+              <i class="bi bi-play-fill"></i> Auto Play Delivery Journey
+            </button>
+          </div>
+
+          <div class="sim-status-display" style="background: linear-gradient(135deg, var(--color-navy-dark) 0%, var(--color-navy) 100%);">
+            <div>
+              <span class="badge-tag badge-gold" style="margin-bottom: 8px; font-size: 0.78rem;">
+                <i class="bi bi-geo-alt-fill"></i> LIVE STATUS
+              </span>
+              <h3 id="sim-status-title" style="color: #FFFFFF; font-size: 1.35rem; margin-bottom: 6px;">1. Parent's Home Kitchen (09:45 AM)</h3>
+              <p id="sim-status-desc" style="color: #CBD5E1; font-size: 0.98rem;">Parent packs the food with love. No early morning panic. Insulated AVR Dabba seal is locked.</p>
+            </div>
+            <div style="background: rgba(255,255,255,0.08); padding: 1.2rem; border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.15);">
+              <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+                <span style="color:#94A3B8; font-size:0.9rem;"><i class="bi bi-thermometer-sun"></i> Food Temp:</span>
+                <strong id="sim-status-temp" style="color:#FCD34D;">78°C (Fresh Hot)</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:#94A3B8; font-size:0.9rem;"><i class="bi bi-shield-lock-fill"></i> Security Gate:</span>
+                <strong id="sim-status-state" style="color:#4ADE80;">Verified Pass</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DETAILED TIMELINE WITH AI STEP IMAGES ================= -->
+    <section class="timeline-section">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-red">
+            <i class="bi bi-calendar-check"></i> Daily Operations Routine
+          </span>
+          <h2>The Daily Operations Routine</h2>
+          <p>Every minute is planned for maximum safety, nutrition retention, and zero interruption to classes.</p>
+        </div>
+
+        <div class="timeline-flow">
+          
+          <!-- Node 1: Home Cooking & Pickup -->
+          <div class="timeline-node scroll-reveal-item">
+            <div class="timeline-time-badge">
+              <span class="time-icon"><i class="bi bi-egg-fried"></i></span>
+              <span>09:30 AM</span>
+            </div>
+            <div class="timeline-card-wrap">
+              <div class="timeline-card">
+                <div class="timeline-card-img">
+                  <img src="assets/images/slide-pickup-doorstep.jpg" alt="Mother Handing Over Dabba to Delivery Boy">
+                </div>
+                <div class="timeline-card-content">
+                  <span class="badge-tag badge-gold" style="width:fit-content; font-size:0.75rem;">PHASE 1</span>
+                  <h3>Cook Peacefully & Doorstep Pickup</h3>
+                  <p>Wake up at normal morning hours. Prepare fresh rotis, rice, dal, and vegetables between 9:00 AM and 10:00 AM. Our verified executive arrives right at your doorstep.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 2: Walking & Scooter Transit -->
+          <div class="timeline-node scroll-reveal-item">
+            <div class="timeline-time-badge">
+              <span class="time-icon"><i class="bi bi-scooter"></i></span>
+              <span>10:45 AM</span>
+            </div>
+            <div class="timeline-card-wrap">
+              <div class="timeline-card">
+                <div class="timeline-card-img">
+                  <img src="assets/images/delivery-boy-walking-scene.jpg" alt="Delivery Executive in Transit">
+                </div>
+                <div class="timeline-card-content">
+                  <span class="badge-tag badge-navy" style="width:fit-content; font-size:0.75rem;">PHASE 2</span>
+                  <h3>5-Hour Heat-Lock Insulated Transit</h3>
+                  <p>Secured in specialized heavy-duty thermal insulated bags, meals maintain 65°C+ heat while traveling smoothly along cluster routes across Hyderabad schools.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 3: School Gate Drop-Off -->
+          <div class="timeline-node scroll-reveal-item">
+            <div class="timeline-time-badge">
+              <span class="time-icon"><i class="bi bi-building-check"></i></span>
+              <span>11:45 AM</span>
+            </div>
+            <div class="timeline-card-wrap">
+              <div class="timeline-card">
+                <div class="timeline-card-img">
+                  <img src="assets/images/slide-school-handover.jpg" alt="Delivery Partner at School Drop-off Counter">
+                </div>
+                <div class="timeline-card-content">
+                  <span class="badge-tag badge-green" style="width:fit-content; font-size:0.75rem;">PHASE 3</span>
+                  <h3>School Security Drop-Off Counter Handover</h3>
+                  <p>We arrive at the school campus with authorized school security badges. Boxes are sorted by Classroom, Section, and Student Roll Number with zero classroom disturbance.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 4: Lunch Recess Joy -->
+          <div class="timeline-node scroll-reveal-item">
+            <div class="timeline-time-badge">
+              <span class="time-icon"><i class="bi bi-bell-fill"></i></span>
+              <span>12:15 PM</span>
+            </div>
+            <div class="timeline-card-wrap">
+              <div class="timeline-card">
+                <div class="timeline-card-img">
+                  <img src="assets/images/slide-child-eating-happy.jpg" alt="Child Eating Steaming Hot Home Food at Desk">
+                </div>
+                <div class="timeline-card-content">
+                  <span class="badge-tag badge-red" style="width:fit-content; font-size:0.75rem;">PHASE 4</span>
+                  <h3>Lunch Bell Rings! Hot Home Meal Dining</h3>
+                  <p>Your child opens a steaming hot, mother-cooked meal full of love and energy, keeping them nourished and sharp for afternoon lessons!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 5: Afternoon Dabba Return -->
+          <div class="timeline-node scroll-reveal-item">
+            <div class="timeline-time-badge">
+              <span class="time-icon"><i class="bi bi-arrow-repeat"></i></span>
+              <span>02:30 PM</span>
+            </div>
+            <div class="timeline-card-wrap">
+              <div class="timeline-card">
+                <div class="timeline-card-img">
+                  <img src="assets/images/service-dabba-return.jpg" alt="Afternoon Dabba Safe Return">
+                </div>
+                <div class="timeline-card-content">
+                  <span class="badge-tag badge-gold" style="width:fit-content; font-size:0.75rem;">PHASE 5</span>
+                  <h3>Afternoon Collection & Doorstep Return</h3>
+                  <p>Empty lunch boxes are collected back from school reception and safely returned to your home doorstep before 4:30 PM ready for the next day's packing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THERMAL TECHNOLOGY & HYGIENE ================= -->
+    <section class="tech-section">
+      <div class="container">
+        <div class="section-header scroll-reveal-item">
+          <span class="badge-tag badge-green">
+            <i class="bi bi-shield-check"></i> Cleanliness & Safety Standard
+          </span>
+          <h2>Insulation & Hygiene Technology</h2>
+          <p>Ensuring zero chemical contamination, zero plastic leaching, and optimal thermal retention.</p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card scroll-reveal-item">
+            <div class="tech-icon"><i class="bi bi-fire" style="color: var(--color-primary);"></i></div>
+            <h3>5-Hour Heat Lock</h3>
+            <p>Advanced vacuum-sealed insulation traps thermal energy, ensuring the meal remains comfortably warm (65°C+) till the lunch bell.</p>
+          </div>
+
+          <div class="tech-card scroll-reveal-item">
+            <div class="tech-icon"><i class="bi bi-box-seam" style="color: var(--color-gold);"></i></div>
+            <h3>100% Stainless Steel</h3>
+            <p>Food-grade 304 stainless steel interior means zero contact with harmful microplastics or synthetic disposable boxes.</p>
+          </div>
+
+          <div class="tech-card scroll-reveal-item">
+            <div class="tech-icon"><i class="bi bi-droplet-half" style="color: var(--color-navy);"></i></div>
+            <h3>Spill-Proof Locking Gaskets</h3>
+            <p>High-grade silicone seals prevent curries, sambar, and rasam from leaking during transit across Hyderabad roads.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-content scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-stars"></i> Experience Stress-Free Mornings
+          </span>
+          <h2>Start Your Child's Hot Lunch Box Delivery</h2>
+          <p>Connect with our Hyderabad coordinator on WhatsApp for instant school route confirmation.</p>
+          <div class="cta-banner-buttons">
+            <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn-whatsapp">
+              <i class="bi bi-whatsapp"></i>
+              <span>Start on WhatsApp (92812 71759)</span>
+            </a>
+            <a href="pricing.html" class="btn btn-secondary">
+              <i class="bi bi-tag-fill"></i>
+              <span>View Subscription Plans</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-badge-box">
+              <img src="assets/images/logo.jpg" alt="AVR Dabba Mascot" class="brand-logo-img">
+            </div>
+            <div class="brand-text-stack">
+              <span class="brand-main-title" style="color: #FFFFFF;">AVR <span class="gold-txt">DABBA</span></span>
+              <span class="brand-sub-tagline" style="color: #FCD34D;">You Cook With Love • We Deliver With Care</span>
+            </div>
+          </a>
+          <p>
+            The pioneer in school lunch box delivery across Hyderabad. Serving loving parents and hungry children every school day.
+          </p>
+          <div class="footer-slogan-highlight">
+            "You Cook With Love – We Deliver With Care"
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Services</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="pricing.html">Pricing Plans</a></li>
+            <li><a href="reviews.html">Live Ratings</a></li>
+            <li><a href="contact.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Safety Standards</h4>
+          <ul class="footer-links">
+            <li><a href="how-it-works.html">5-Hour Heat Lock</a></li>
+            <li><a href="how-it-works.html">Spill-Proof Gaskets</a></li>
+            <li><a href="how-it-works.html">Verified Delivery Fleet</a></li>
+            <li><a href="how-it-works.html">School Security Clearances</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>Call / WhatsApp: <a href="tel:9281271759">92812 71759</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>Email: <a href="mailto:avrdabba@gmail.com">avrdabba@gmail.com</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-instagram"></i>
+              <span>Instagram: <a href="https://instagram.com/avrdabba_hyd" target="_blank">@avrdabba_hyd</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 AVR DABBA. All Rights Reserved.</div>
+        <div class="footer-socials">
+          <a href="javascript:void(0)" onclick="openWhatsApp()" class="social-btn"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://instagram.com/avrdabba_hyd" target="_blank" class="social-btn"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/3d-game-bg.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/3d-card-tilt.js"></script>
+  <script src="js/how-it-works.js"></script>
+</body>
+</html>

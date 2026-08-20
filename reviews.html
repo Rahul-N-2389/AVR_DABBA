@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews & Live Ratings | AVR DABBA</title>
+  <meta name="description" content="Read authentic reviews from parents using AVR Dabba lunch box delivery service across schools in Hyderabad. Submit your live rating and experience.">
+  
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/reviews.css">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+</head>
+<body>
+
+  <!-- ================= FLOATING GLASSMORPHIC NAVBAR ================= -->
+  <div class="site-header-wrap">
+    <header class="site-header">
+      <div class="nav-container">
+        
+        <a href="index.html" class="brand-logo" title="AVR Dabba Home">
+          <div class="brand-badge-box">
+            <img src="assets/images/logo.jpg" alt="AVR Dabba Logo" class="brand-logo-img">
+          </div>
+          <div class="brand-text-stack">
+            <span class="brand-main-title">AVR <span class="gold-txt">DABBA</span></span>
+            <span class="brand-sub-tagline">YOU COOK WITH LOVE, WE DELIVER WITH CARE</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item"><a href="about.html">About</a></li>
+          <li class="nav-item"><a href="menu.html">Services</a></li>
+          <li class="nav-item"><a href="how-it-works.html">How it works</a></li>
+          <li class="nav-item"><a href="pricing.html">Pricing</a></li>
+          <li class="nav-item active"><a href="reviews.html">Reviews</a></li>
+          <li class="nav-item"><a href="contact.html">FAQ</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="tel:9281271759" class="nav-phone-link" title="Call AVR Dabba">
+            <i class="bi bi-telephone-fill"></i>
+            <span>+91 92812 71759</span>
+          </a>
+          <a href="javascript:void(0)" onclick="openWhatsApp('Hi AVR Dabba, I want to book daily school lunch box pickup for my child!')" class="btn-nav-dark">
+            <i class="bi bi-whatsapp"></i>
+            <span>Get Started</span>
+          </a>
+          <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- ================= PAGE BANNER ================= -->
+    <section class="page-hero-banner">
+      <div class="container">
+        
+        <div class="notice-delivery-only glass-card scroll-reveal-item" style="max-width: 880px; margin: 0 auto 2rem auto;">
+          <div class="notice-icon-box">
+            <i class="bi bi-patch-check-fill"></i>
+          </div>
+          <div class="notice-text" style="text-align: left;">
+            <h4>Authentic Verified Parent Community</h4>
+            <p>Reviews submitted by parents having their home-cooked lunch boxes delivered to Oakridge, DPS, CHIREC, HPS, Jubilee Hills Public School, and 45+ schools in Hyderabad.</p>
+          </div>
+        </div>
+
+        <span class="badge-tag badge-gold scroll-reveal-item">
+          <i class="bi bi-star-fill"></i> Parent Community Voice
+        </span>
+        <h1 class="scroll-reveal-item" style="margin-top: 8px;">Verified Parent Reviews & Live Ratings</h1>
+        <p class="scroll-reveal-item" style="max-width: 780px; margin: 0.8rem auto 0 auto; font-size: 1.15rem;">
+          Real experiences from mothers and fathers across top international and CBSE schools in Hyderabad.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS MAIN HUB ================= -->
+    <section class="reviews-hub-section">
+      <div class="container">
+        <div class="reviews-main-grid">
+          
+          <!-- Left Column: Summary Stats & Add Rating Form -->
+          <div class="ratings-side-column">
+            
+            <!-- Summary Stats Card -->
+            <div class="rating-summary-card glass-card scroll-reveal-item">
+              <div class="big-rating-display">
+                <div class="big-rating-num" id="reviews-avg-num">4.9</div>
+                <div id="reviews-avg-stars" style="margin-top: 6px;"></div>
+                <p id="reviews-total-text" style="font-weight: 800; color: var(--color-gold-dark); font-size: 1rem; margin-top: 6px;">
+                  Based on verified parent reviews
+                </p>
+              </div>
+
+              <!-- Distribution Bars -->
+              <div class="bars-list">
+                <div class="bar-row">
+                  <span>5 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                  <div class="bar-track"><div class="bar-fill" id="rev-bar-5"></div></div>
+                  <span id="rev-pct-5"></span>
+                </div>
+                <div class="bar-row">
+                  <span>4 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                  <div class="bar-track"><div class="bar-fill" id="rev-bar-4"></div></div>
+                  <span id="rev-pct-4"></span>
+                </div>
+                <div class="bar-row">
+                  <span>3 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                  <div class="bar-track"><div class="bar-fill" id="rev-bar-3"></div></div>
+                  <span id="rev-pct-3"></span>
+                </div>
+                <div class="bar-row">
+                  <span>2 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                  <div class="bar-track"><div class="bar-fill" id="rev-bar-2"></div></div>
+                  <span id="rev-pct-2"></span>
+                </div>
+                <div class="bar-row">
+                  <span>1 <i class="bi bi-star-fill" style="color:var(--color-gold);"></i></span>
+                  <div class="bar-track"><div class="bar-fill" id="rev-bar-1"></div></div>
+                  <span id="rev-pct-1"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Submit Rating Form Card -->
+            <div class="review-form-card glass-card scroll-reveal-item">
+              <div class="form-header-badge">
+                <span class="badge-tag badge-gold">
+                  <i class="bi bi-pencil-fill"></i> Submit Verified Review
+                </span>
+              </div>
+              <h3 style="font-size: 1.45rem; color: var(--color-navy); margin-bottom: 0.4rem; margin-top: 8px;">Share Your Experience</h3>
+              <p style="font-size: 0.95rem; margin-bottom: 1.2rem;">Your rating helps other parents enjoy stress-free mornings and warm home food.</p>
+
+              <form id="page-review-form">
+                <input type="hidden" name="rating" value="5">
+
+                <div class="form-group-wrap">
+                  
+                  <!-- Star Rating Picker -->
+                  <div class="form-field">
+                    <label>Select Rating: <span style="color: var(--color-primary);">*</span></label>
+                    <div class="star-picker-row">
+                      <button type="button" class="star-picker-btn selected" data-star="1"><i class="bi bi-star-fill"></i></button>
+                      <button type="button" class="star-picker-btn selected" data-star="2"><i class="bi bi-star-fill"></i></button>
+                      <button type="button" class="star-picker-btn selected" data-star="3"><i class="bi bi-star-fill"></i></button>
+                      <button type="button" class="star-picker-btn selected" data-star="4"><i class="bi bi-star-fill"></i></button>
+                      <button type="button" class="star-picker-btn selected" data-star="5"><i class="bi bi-star-fill"></i></button>
+                      <span id="rating-status-text" style="font-size: 0.88rem; font-weight: 800; color: var(--color-gold-dark); margin-left: 6px;">
+                        Outstanding (5/5)
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Parent Name & Child Class -->
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-field">
+                      <label for="reviewer-name">Parent Name <span style="color: var(--color-primary);">*</span></label>
+                      <input type="text" id="reviewer-name" placeholder="e.g. Sowmya Rao" required>
+                    </div>
+                    <div class="form-field">
+                      <label for="reviewer-class">Child's Grade</label>
+                      <input type="text" id="reviewer-class" placeholder="e.g. Grade 4">
+                    </div>
+                  </div>
+
+                  <!-- School Name -->
+                  <div class="form-field">
+                    <label for="reviewer-school">Child's School Name <span style="color: var(--color-primary);">*</span></label>
+                    <input type="text" id="reviewer-school" placeholder="e.g. Oakridge / DPS / CHIREC / HPS" required>
+                  </div>
+
+                  <!-- Review Comment -->
+                  <div class="form-field">
+                    <label for="reviewer-text">Review Comment <span style="color: var(--color-primary);">*</span></label>
+                    <textarea id="reviewer-text" rows="3" placeholder="How has AVR Dabba helped you and your child?" required></textarea>
+                  </div>
+
+                  <!-- Tag Checkboxes -->
+                  <div class="form-field">
+                    <label>Highlight Badges:</label>
+                    <div class="tags-checkbox-grid">
+                      <label class="tag-checkbox-label">
+                        <input type="checkbox" name="review-tags" value="Hot & Steaming" checked> <i class="bi bi-fire"></i> Hot & Steaming
+                      </label>
+                      <label class="tag-checkbox-label">
+                        <input type="checkbox" name="review-tags" value="Zero Morning Rush" checked> <i class="bi bi-alarm"></i> Zero 5 AM Rush
+                      </label>
+                      <label class="tag-checkbox-label">
+                        <input type="checkbox" name="review-tags" value="Punctual Delivery" checked> <i class="bi bi-truck"></i> Punctual Pickup
+                      </label>
+                      <label class="tag-checkbox-label">
+                        <input type="checkbox" name="review-tags" value="Safe & Verified"> <i class="bi bi-shield-check"></i> Verified Partner
+                      </label>
+                    </div>
+                  </div>
+
+                  <button type="submit" class="btn btn-dark-navy" style="width: 100%;">
+                    <i class="bi bi-send-fill"></i>
+                    <span>Publish Rating Live</span>
+                  </button>
+
+                </div>
+              </form>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Filter Bar & Live Reviews Feed -->
+          <div class="reviews-feed-column">
+            
+            <!-- Filter Bar -->
+            <div class="feed-filter-bar glass-card scroll-reveal-item">
+              <div class="filter-pills">
+                <button class="filter-pill-btn active" data-star="0">All Reviews</button>
+                <button class="filter-pill-btn" data-star="5">5 <i class="bi bi-star-fill"></i></button>
+                <button class="filter-pill-btn" data-star="4">4 <i class="bi bi-star-fill"></i></button>
+                <button class="filter-pill-btn" data-star="3">3 <i class="bi bi-star-fill"></i></button>
+              </div>
+
+              <div class="search-input-wrap">
+                <i class="bi bi-search search-icon"></i>
+                <input type="text" id="search-reviews-input" placeholder="Search by school (e.g. Oakridge, DPS, CHIREC)...">
+              </div>
+            </div>
+
+            <!-- Dynamic Reviews List -->
+            <div class="reviews-list-wrap" id="full-reviews-list">
+              <!-- Populated dynamically by reviews.js -->
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="cta-banner-section">
+      <div class="container">
+        <div class="cta-banner-content scroll-reveal-item">
+          <span class="badge-tag badge-gold">
+            <i class="bi bi-people-fill"></i> Join Hundreds of Satisfied Families
+          </span>
+          <h2>Give Your Child Hot Homemade Food at School Tomorrow</h2>
+          <p>Book your daily lunch box pickup slot on WhatsApp in less than 2 minutes.</p>
+          <div class="cta-banner-buttons">
+            <a href="javascript:void(0)" onclick="openWhatsApp()" class="btn btn-whatsapp">
+              <i class="bi bi-whatsapp"></i>
+              <span>Book on WhatsApp (92812 71759)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= GLOBAL FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-badge-box">
+              <img src="assets/images/logo.jpg" alt="AVR Dabba Mascot" class="brand-logo-img">
+            </div>
+            <div class="brand-text-stack">
+              <span class="brand-main-title" style="color: #FFFFFF;">AVR <span class="gold-txt">DABBA</span></span>
+              <span class="brand-sub-tagline" style="color: #FCD34D;">You Cook With Love • We Deliver With Care</span>
+            </div>
+          </a>
+          <p>
+            You Cook With Love – We Deliver With Care.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Mission</a></li>
+            <li><a href="menu.html">Delivery Guidelines</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="pricing.html">Pricing Plans</a></li>
+            <li><a href="reviews.html">Live Ratings</a></li>
+            <li><a href="contact.html">Contact & Schools</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Details</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>Call / WhatsApp: <a href="tel:9281271759">92812 71759</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>Email: <a href="mailto:avrdabba@gmail.com">avrdabba@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 AVR DABBA. All Rights Reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/3d-game-bg.js"></script>
+  <script src="js/scroll-reveal.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/ratings.js"></script>
+  <script src="js/3d-card-tilt.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>

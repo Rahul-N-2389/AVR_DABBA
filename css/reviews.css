@@ -1,0 +1,299 @@
+/* ==========================================================================
+   ENTERPRISE REVIEWS & LIVE RATINGS STYLES - AVR DABBA
+   ========================================================================== */
+
+.page-hero-banner {
+  padding: 4rem 0 3rem 0;
+  background: linear-gradient(135deg, #FCF9F2 0%, #F5EEDB 100%);
+  text-align: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.reviews-hub-section {
+  padding: 4.5rem 0 6rem 0;
+  background: var(--bg-cream);
+}
+
+.reviews-main-grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 2.8rem;
+  align-items: flex-start;
+}
+
+/* Left Column: Summary Card & Submission Form */
+.ratings-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: sticky;
+  top: 100px;
+}
+
+.rating-summary-card {
+  background: #FFFFFF;
+  padding: 2.4rem;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.big-rating-display {
+  text-align: center;
+  border-bottom: 1px solid #F1F5F9;
+  padding-bottom: 1.4rem;
+}
+
+.big-rating-num {
+  font-family: var(--font-heading);
+  font-size: 4.2rem;
+  font-weight: 800;
+  color: var(--color-navy);
+  line-height: 1;
+}
+
+.sentiment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #DCFCE7;
+  color: #15803D;
+  font-weight: 800;
+  font-size: 0.88rem;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  margin-top: 6px;
+}
+
+.review-form-card {
+  background: #FFFFFF;
+  padding: 2.2rem;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--color-gold);
+  box-shadow: var(--shadow-card);
+}
+
+/* Right Column: Filters & Feed */
+.reviews-feed-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.feed-filter-bar {
+  background: #FFFFFF;
+  padding: 1.2rem 1.6rem;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.filter-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-pill-btn {
+  background: #F8FAFC;
+  border: 1.5px solid #CBD5E1;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filter-pill-btn:hover {
+  background: var(--color-gold-soft);
+  border-color: var(--color-gold);
+}
+
+.filter-pill-btn.active {
+  background: var(--color-navy);
+  color: #FFFFFF;
+  border-color: var(--color-navy);
+}
+
+.search-input-wrap {
+  position: relative;
+  min-width: 260px;
+  flex: 1;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94A3B8;
+  font-size: 0.95rem;
+}
+
+.search-input-wrap input {
+  width: 100%;
+  padding: 8px 12px 8px 36px;
+  border: 1.5px solid #CBD5E1;
+  border-radius: var(--radius-full);
+  outline: none;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  background: #F8FAFC;
+  transition: all var(--transition-fast);
+}
+
+.search-input-wrap input:focus {
+  background: #FFFFFF;
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(200, 129, 45, 0.15);
+}
+
+/* Review Cards Feed */
+.reviews-list-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pro-review-card {
+  background: #FFFFFF;
+  padding: 2.2rem;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pro-review-card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--color-gold);
+}
+
+.pro-review-card.is-new-review {
+  border: 2px solid var(--color-gold);
+  background: #FFFDF9;
+}
+
+.review-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.parent-profile-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.parent-avatar-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-gold) 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(11, 37, 69, 0.15);
+}
+
+.parent-meta h4 {
+  font-size: 1.22rem;
+  color: var(--color-navy);
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.school-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-gold-dark);
+}
+
+.review-date-str {
+  font-size: 0.82rem;
+  color: #94A3B8;
+  font-weight: 600;
+}
+
+.review-body-text {
+  font-size: 1.05rem;
+  color: var(--color-text);
+  line-height: 1.7;
+}
+
+.review-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid #F1F5F9;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.review-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.helpful-btn {
+  background: #F8FAFC;
+  border: 1px solid #CBD5E1;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-navy);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.helpful-btn:hover {
+  background: var(--color-gold-soft);
+  color: var(--color-gold-dark);
+  border-color: var(--color-gold);
+}
+
+@media (max-width: 960px) {
+  .reviews-main-grid {
+    grid-template-columns: 1fr;
+  }
+  .ratings-side-column {
+    position: static;
+  }
+}
